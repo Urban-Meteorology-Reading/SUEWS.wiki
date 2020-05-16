@@ -5,3 +5,4 @@ Manuals
 
 Tutorials
 * [UMEP](https://umep-docs.readthedocs.io/projects/tutorial/en/latest/)
+* [SuPy](https://supy.readthedocs.io/en/latest/tutorial/tutorial.html)
